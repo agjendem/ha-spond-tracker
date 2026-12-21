@@ -14,7 +14,7 @@ jobs:
   release-please:
     runs-on: ubuntu-latest
     steps:
-      - uses: googleapis/release-please-action@v5.0.0
+      - uses: googleapis/release-please-action@v5.0.2
         with:
           # Use a PAT (not GITHUB_TOKEN) so that the push to the release
           # branch triggers our other workflows (Lint, Validate). With
